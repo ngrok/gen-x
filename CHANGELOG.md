@@ -1,5 +1,11 @@
 # @ngrok/gen-x
 
+## 0.6.2
+
+### Patch Changes
+
+- [#64](https://github.com/ngrok/gen-x/pull/64) [`2690e66`](https://github.com/ngrok/gen-x/commit/2690e66edf1e414de4d78debb0b49efe4f98dc1c) Thanks [@cody-dot-js](https://github.com/cody-dot-js)! - Update the build toolchain and development dependencies. The published code does not change.
+
 ## 0.6.1
 
 ### Patch Changes
