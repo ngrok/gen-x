@@ -1,5 +1,11 @@
 # @ngrok/gen-x
 
+## 0.7.0
+
+### Minor Changes
+
+- [#71](https://github.com/ngrok/gen-x/pull/71) [`50e62f5`](https://github.com/ngrok/gen-x/commit/50e62f5a913db53a1daf6ee74a193007f26fcdd4) Thanks [@cody-dot-js](https://github.com/cody-dot-js)! - Require Node 26.15.1 or later. Set `engines.node` to `>=26.15.1` to pick up the fix for CVE-2026-143945, a critical `JSON.parse()` vulnerability.
+
 ## 0.6.2
 
 ### Patch Changes
