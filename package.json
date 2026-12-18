@@ -47,7 +47,7 @@
     "@changesets/changelog-github": "2.0.1",
     "@changesets/cli": "3.1.0",
     "@total-typescript/ts-reset": "0.6.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "tsrs": "7.1.0-rc.2",
